@@ -1,0 +1,6 @@
+{
+  "title": "OpenClaude",
+  "description": "OpenClaude is an open-source coding-agent CLI for cloud and local model providers. Use OpenAI-compatible APIs, Gemini, Codex, Ollama, and more in one terminal-first workflow.",
+  "category": "Developer Tools",
+  "icon": "icon.svg"
+}
